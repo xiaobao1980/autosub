@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-12T12:55:28+00:00",
+  "sources": [
+    {
+      "name": "airport-tested",
+      "nodes": 1614,
+      "note": "跳过不可识别 0"
+    },
+    {
+      "name": "freenode",
+      "nodes": 18,
+      "note": "跳过不可识别 0"
+    },
+    {
+      "name": "free-servers",
+      "nodes": 6,
+      "note": "跳过不可识别 0"
+    },
+    {
+      "name": "v2rayfree",
+      "nodes": 0,
+      "note": "跳过不可识别 0"
+    }
+  ],
+  "candidates": 1625,
+  "alive": 300,
+  "alive_this_run": 0,
+  "carried": 0,
+  "alive_ratio": 18.46,
+  "best_median_ms": null,
+  "types": [
+    {
+      "type": "vless",
+      "n": 198
+    },
+    {
+      "type": "hysteria2",
+      "n": 6
+    },
+    {
+      "type": "ss",
+      "n": 27
+    },
+    {
+      "type": "trojan",
+      "n": 47
+    },
+    {
+      "type": "http",
+      "n": 4
+    },
+    {
+      "type": "wireguard",
+      "n": 12
+    },
+    {
+      "type": "vmess",
+      "n": 5
+    },
+    {
+      "type": "socks5",
+      "n": 1
+    }
+  ]
+}
